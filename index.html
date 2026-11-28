@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JM Automotivos | Peças e Acessórios</title>
+  <meta name="description" content="JM Automotivos – peças e acessórios automotivos com atendimento rápido pelo WhatsApp. Motor, freios, suspensão, elétrica, filtros e acessórios.">
+  <meta name="theme-color" content="#1c1f24">
+  <link rel="icon" href="assets/emblem.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="#inicio" class="brand" aria-label="JM Automotivos - início">
+      <img src="assets/emblem.jpg" alt="" width="44" height="42">
+      <span><b>JM</b> Automotivos</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#produtos">Produtos</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="topbar__actions">
+      <button class="cart-btn" id="openCart" aria-label="Abrir carrinho">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM5.2 4l.4 2H21l-2.2 8.4a2 2 0 0 1-1.9 1.6H8.1a2 2 0 0 1-2-1.6L3.4 2H1V0h3.2a1 1 0 0 1 1 .8L5.2 4Z" transform="translate(0 1)"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Peças e acessórios automotivos</p>
+        <h1>A peça certa para o seu carro, <span>sem complicação.</span></h1>
+        <p class="lead">Monte seu pedido aqui no site e finalize direto pelo WhatsApp. Atendimento rápido, orçamento na hora e as melhores marcas do mercado.</p>
+        <div class="hero__cta">
+          <a href="#produtos" class="btn btn--orange">Ver produtos</a>
+          <a href="#" data-wa class="btn btn--ghost">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.6.4.1.1.1.8-.2 1.5Z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+        <ul class="hero__perks">
+          <li><b>Orçamento</b> rápido</li>
+          <li><b>Peças</b> de qualidade</li>
+          <li><b>Entrega</b> em Salvador e RMS</li>
+        </ul>
+      </div>
+      <div class="hero__logo">
+        <img src="assets/logo.webp" alt="Logo JM Automotivos – Peças e Acessórios" width="420" height="420">
+      </div>
+    </div>
+  </section>
+
+  <section class="categories" id="categorias">
+    <div class="container">
+      <h2 class="section-title">Categorias</h2>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <section class="products" id="produtos">
+    <div class="container">
+      <div class="products__head">
+        <h2 class="section-title">Nossos produtos</h2>
+        <div class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>
+          <input type="search" id="search" placeholder="Buscar peça, marca ou veículo..." aria-label="Buscar produtos">
+        </div>
+      </div>
+      <div class="chips" id="chips" role="tablist"></div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>Nenhum produto encontrado. <a href="#" data-wa>Pergunte pelo WhatsApp</a> — temos muito mais peças do que as listadas aqui!</p>
+    </div>
+  </section>
+
+  <section class="banner">
+    <div class="container banner__inner">
+      <div>
+        <h2>Não encontrou a peça que procura?</h2>
+        <p>Envie o modelo, ano e motor do seu veículo que a gente localiza pra você.</p>
+      </div>
+      <a href="#" data-wa data-msg="Olá! Estou procurando uma peça. Meu veículo é: " class="btn btn--orange">Solicitar orçamento</a>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="container about__grid">
+      <div class="feature">
+        <div class="feature__icon">⚙️</div>
+        <h3>Peças de qualidade</h3>
+        <p>Trabalhamos com marcas reconhecidas e peças com garantia.</p>
+      </div>
+      <div class="feature">
+        <div class="feature__icon">⚡</div>
+        <h3>Atendimento ágil</h3>
+        <p>Resposta rápida pelo WhatsApp, com orçamento sem compromisso.</p>
+      </div>
+      <div class="feature">
+        <div class="feature__icon">🚚</div>
+        <h3>Entrega</h3>
+        <p>Entregamos em Salvador e Região Metropolitana. Consulte o frete.</p>
+      </div>
+      <div class="feature">
+        <div class="feature__icon">💳</div>
+        <h3>Formas de pagamento</h3>
+        <p>Pix, cartão de crédito e débito. Parcelamento disponível.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contato">
+  <div class="container footer__grid">
+    <div>
+      <a href="#inicio" class="brand brand--footer">
+        <img src="assets/emblem.jpg" alt="" width="44" height="42">
+        <span><b>JM</b> Automotivos</span>
+      </a>
+      <p class="muted">Peças e acessórios automotivos.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul class="contact">
+        <li><a href="https://wa.me/5571991408209" target="_blank" rel="noopener">📞 (71) 99140-8209</a></li>
+        <li><a href="https://wa.me/5571996867807" target="_blank" rel="noopener">📞 (71) 99686-7807</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Redes sociais</h4>
+      <ul class="contact">
+        <li><a href="https://www.instagram.com/jm_automotiv0/" target="_blank" rel="noopener">📷 @jm_automotiv0</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <small>© <span id="year"></span> JM Automotivos. Todos os direitos reservados.</small>
+  </div>
+</footer>
+
+<!-- Carrinho -->
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Carrinho" aria-hidden="true">
+  <div class="drawer__head">
+    <h3>Seu pedido</h3>
+    <button class="icon-btn" id="closeCart" aria-label="Fechar carrinho">✕</button>
+  </div>
+  <ul class="drawer__items" id="cartItems"></ul>
+  <p class="drawer__empty" id="cartEmpty">Seu carrinho está vazio.</p>
+  <div class="drawer__foot" id="cartFoot">
+    <div class="drawer__total"><span>Total estimado</span><b id="cartTotal">R$ 0,00</b></div>
+    <label class="field">Seu nome
+      <input type="text" id="custName" placeholder="Ex.: João Silva" autocomplete="name">
+    </label>
+    <label class="field">Veículo (modelo / ano)
+      <input type="text" id="custCar" placeholder="Ex.: Gol 1.0 2015">
+    </label>
+    <label class="field">Atendente
+      <select id="custPhone">
+        <option value="5571991408209">(71) 99140-8209</option>
+        <option value="5571996867807">(71) 99686-7807</option>
+      </select>
+    </label>
+    <button class="btn btn--wa btn--block" id="checkout">Finalizar pedido no WhatsApp</button>
+    <button class="link-btn" id="clearCart">Limpar carrinho</button>
+  </div>
+</aside>
+
+<a href="#" data-wa class="wa-float" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.6.4.1.1.1.8-.2 1.5Z"/></svg>
+</a>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
